@@ -1,6 +1,6 @@
 To install VPN Manager, either install my Kodi repository which allow the plugin to auto update, or install the plugin directly.
 
-## Repository
+## Repository Install
 * Download the repository here : [Repository](github.com/Zomboided/repository.zomboided.plugins/releases/latest )
 * Install it via Systems/Addons/Install from zip
 * Then install VPN Manager via Systems/Addons/Install from repository/Zomboided Addon repository
