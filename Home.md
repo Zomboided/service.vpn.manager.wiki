@@ -45,3 +45,4 @@ The following providers have been added, but have not been verified as working y
 * SecureVPN.to
 * RA4W
 * VPNSecure
+* Hide.me (doesn't work well, see [here](https://forum.libreelec.tv/thread-1460-post-11058.html#pid11058)
