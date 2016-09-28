@@ -7,7 +7,7 @@ To install VPN Manager, either install my Kodi repository which allow the addon 
 
 
 ## Direct Install
-* Download the latest version here : [Latest Version](https://github.com/Zomboided/service.vpn.manager/releases/latest)
+* Download the latest version here : [Addon](https://github.com/Zomboided/service.vpn.manager/releases/latest)
 * Install it via System/Addons/Install from zip file.
 
 
@@ -48,7 +48,8 @@ If you have other software installed also controlling the VPN, this may cause a 
 
 
 ### Windows
-Download the install package from http://openvpn.net, install it, **keeping the option checked to update the path**. 
+Download the install package from http://openvpn.net and install it.  **You must keep the option checked to update the path**.
+
 When you run Kodi, you must run it as administrator (otherwise updating the routing table will fail during VPN connection). 
 
 If you have other software installed also controlling the VPN (including packages provided by your VPN provider), this may cause a conflict.  You should decide if you want to manage the VPN outside of the Kodi environment or not.
