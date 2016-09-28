@@ -15,7 +15,7 @@ This is a Kodi addon that's designed to make it easy to set up and manage VPN co
 * **Android is not currently supported**
 
 ## Supported VPN providers
-* Private Internet Access
+* PIA / Private Internet Access
 * IPVanish
 * VyprVPN
 * Invisible Browsing VPN
