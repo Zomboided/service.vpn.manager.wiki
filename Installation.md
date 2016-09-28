@@ -27,12 +27,21 @@ http://openelec.tv/forum/12-guides-tips-and-tricks/78044-how-to-set-up-a-vpn-usi
 * Or you can download the version that works for me here :
 http://dl.dropboxusercontent.com/u/8983453/network.openvpn.zip
 
-To test your install, ssh into your OpenELEC box (I use putty.exe for Windows to do this). The user is "root" and the password is "openelec" on standard installs. At the prompt enter "openvpn". If you get a page full of options back, then you've got a working version of openvpn. If you get an error or illegal instruction reported then you've a version of openvpn that's not working. If you get command not found, then enter the full path of "/storage/.kodi/addons/network.openvpn/bin/openvpn"
+To test your install, ssh into your OpenELEC box (I use putty.exe for Windows to do this). The user is "root" and the password is "openelec" on standard installs. At the prompt enter "openvpn". If you get a page full of options back, then you've got a working version of openvpn. If you get an error or illegal instruction reported then you've a version of openvpn that's not working. If you get command not found, then enter the full path of `/storage/.kodi/addons/network.openvpn/bin/openvpn`
 
 I have no clue what the differences are between these versions or why they work on some platforms and OpenELEC builds but not others so I can't give any support. There's a discussion thread on these problems here if you want more information http://openelec.tv/forum/12-guides-tips-and-tricks/78044-how-to-set-up-a-vpn-using-brian-hornsby-openvpn-addon
 
-If weird things are happening to your connections and previously you have been running other openvpn plugins, then you should check they're not conflicting with VPN Manager. Uninstall or disable them, and check that there are no openvpn connections happening in "/storage/.config/autostart.sh"
+If weird things are happening to your connections and previously you have been running other openvpn plugins, then you should check they're not conflicting with VPN Manager. Uninstall or disable them, and check that there are no openvpn connections happening in `/storage/.config/autostart.sh`
 
 ### Linux
+In order to run on other Linux platforms, openvpn must be installed in /user/sbin and killall must also available. You'll need to work out how to fix this for your particular Linux install, but some of these commands below maybe helpful (such as for OSMC).  If you're unsure, go use google:
+
+- `sudo apt-get update`
+- `sudo apt-get install openvpn`
+- `sudo apt-get install psmisc`
+
+For all non LE/OE Linux platforms, sudo is also used with the openvpn and killall commands. If this is not required, there's a setting in Settings/Debug to force this off.
+
+On all Linux platforms the openvpn log is always written to `/run` to minimize writes to the disk. If you see an error in the log which suggests openvpn was run but the log was not found, then it could be that you have issues with permissions on the /run directory. You can fix this by changing the permissions or you can use the option in Settings/Debug to force the openvpn log to be written to the Kodi log location.
 
 ### Windows
