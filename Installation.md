@@ -1,17 +1,17 @@
 To install VPN Manager, either install my Kodi repository which allow the addon to auto update, or install the addon directly.  On some platforms you may also need to install openvpn as well.
 
-# Repository Install
+## Repository Install
 * Download the repository here : [Repository](https://github.com/Zomboided/repository.zomboided.plugins/releases/latest)
 * Install it via Systems/Addons/Install from zip
 * Then install VPN Manager via Systems/Addons/Install from repository/Zomboided Addon repository
 
 
-# Direct Install
+## Direct Install
 * Download the latest version here : [Latest Version](https://github.com/Zomboided/service.vpn.manager/releases/latest)
 * Install it via System/Addons/Install from zip file.
 
 
-# Installing openvpn
+## Installing openvpn
 ### LibreELEC and OpenELEC 5 and 7 onwards
 LibreELEC and OpenELEC 5 and 7 come with openvpn already installed.  For these platforms, you just need to install the addon.
 
