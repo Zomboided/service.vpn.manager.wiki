@@ -40,12 +40,13 @@ This is a Kodi addon that's designed to make it easy to set up and manage VPN co
 * TotalVPN
 * WiTopia
 * proXPN
+* VPN.ht
 
 The following providers have been added, but have not been verified as working yet.
-* VPN Unlimited (problems with certificates?  Contact me if you can help)
 * IVPN
 * SecureVPN.to
 * RA4W
 * VPNSecure
+* VPN Unlimited (problems with certificates?  Contact me if you can help)
 * Hide.me (doesn't work well, see [here](https://forum.libreelec.tv/thread-1460-post-11058.html#pid11058))
 
