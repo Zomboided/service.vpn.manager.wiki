@@ -25,7 +25,7 @@ OE 6 removed the VPN executable so it needs to be added before it can be used.  
 
 To test your install, ssh into your OpenELEC box (I use putty.exe for Windows to do this). The user is "root" and the password is "openelec" on standard installs. At the prompt enter "openvpn". If you get a page full of options back, then you've got a working version of openvpn. If you get an error or illegal instruction reported then you've a version of openvpn that's not working. If you get command not found, then enter the full path of `/storage/.kodi/addons/network.openvpn/bin/openvpn`
 
-I have no clue what the differences are between these versions or why they work on some platforms and OpenELEC builds but not others so I can't give any support. There's a discussion thread on these problems here if you want more information http://openelec.tv/forum/12-guides-tips-and-tricks/78044-how-to-set-up-a-vpn-using-brian-hornsby-openvpn-addon
+I have no clue what the differences are between these versions or why they work on some platforms and OpenELEC builds but not others so I can't give any support. There's a discussion thread on these problems [here](http://openelec.tv/forum/12-guides-tips-and-tricks/78044-how-to-set-up-a-vpn-using-brian-hornsby-openvpn-addon) if you want more information 
 
 If weird things are happening to your connections and previously you have been running other openvpn plugins, then you should check they're not conflicting with VPN Manager. Uninstall or disable them, and check that there are no openvpn connections happening in `/storage/.config/autostart.sh`
 
@@ -44,7 +44,7 @@ If you have other software installed also controlling the VPN, this may cause a 
 
 
 ### Windows
-Download the install package from http://openvpn.net and install it.  **You must keep the option checked to update the path**.
+Download the install package from [openvpn.net](http://openvpn.net) and install it.  **You must keep the option checked to update the path**.
 
 When you run Kodi, you must run it as administrator (otherwise updating the routing table will fail during VPN connection). 
 
