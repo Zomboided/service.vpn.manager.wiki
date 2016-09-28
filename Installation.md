@@ -18,14 +18,10 @@ LibreELEC and OpenELEC 5 and 7 come with openvpn already installed.  For these p
 ### OpenELEC 6
 OE 6 removed the VPN executable so it needs to be added before it can be used.  Different people experienced different levels of success using the various methods to do this.  To avoid this general ball ache, I'd advise moving to a newer version or to LibreELEC, but if you want to persist with OE 6, here are the options :
 
-* You can get openvpn from the unofficial openelec repo following the instructions here :
-http://openelec.tv/forum/unofficial-openelec-addons/79148-openvpn-lrusak-repo
-* Or from the metalkettle repo, following the excellent instructions here :
-http://seo-michael.co.uk/tutorial-how-to-install-vpn-for-openelec-on-kodi/
-* Or in the mentioned thread above here :
-http://openelec.tv/forum/12-guides-tips-and-tricks/78044-how-to-set-up-a-vpn-using-brian-hornsby-openvpn-addon?start=15#152133
-* Or you can download the version that works for me here :
-http://dl.dropboxusercontent.com/u/8983453/network.openvpn.zip
+* You can get openvpn from the unofficial openelec repo following the instructions [here](http://openelec.tv/forum/unofficial-openelec-addons/79148-openvpn-lrusak-repo)
+* Or from the metalkettle repo, following the excellent instructions [here](http://seo-michael.co.uk/tutorial-how-to-install-vpn-for-openelec-on-kodi/)
+* Or in the mentioned thread above [here](http://openelec.tv/forum/12-guides-tips-and-tricks/78044-how-to-set-up-a-vpn-using-brian-hornsby-openvpn-addon?start=15#152133)
+* Or you can download the version that works for me [here](http://dl.dropboxusercontent.com/u/8983453/network.openvpn.zip)
 
 To test your install, ssh into your OpenELEC box (I use putty.exe for Windows to do this). The user is "root" and the password is "openelec" on standard installs. At the prompt enter "openvpn". If you get a page full of options back, then you've got a working version of openvpn. If you get an error or illegal instruction reported then you've a version of openvpn that's not working. If you get command not found, then enter the full path of `/storage/.kodi/addons/network.openvpn/bin/openvpn`
 
