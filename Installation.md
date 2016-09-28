@@ -44,4 +44,11 @@ For all non LE/OE Linux platforms, sudo is also used with the openvpn and killal
 
 On all Linux platforms the openvpn log is always written to `/run` to minimize writes to the disk. If you see an error in the log which suggests openvpn was run but the log was not found, then it could be that you have issues with permissions on the /run directory. You can fix this by changing the permissions or you can use the option in Settings/Debug to force the openvpn log to be written to the Kodi log location.
 
+If you have other software installed also controlling the VPN, this may cause a conflict.  You should decide if you want to manage the VPN outside of the Kodi environment or not.
+
+
 ### Windows
+Download the install package from http://openvpn.net, install it, **keeping the option checked to update the path**. 
+When you run Kodi, you must run it as administrator (otherwise updating the routing table will fail during VPN connection). 
+
+If you have other software installed also controlling the VPN (including packages provided by your VPN provider), this may cause a conflict.  You should decide if you want to manage the VPN outside of the Kodi environment or not.
