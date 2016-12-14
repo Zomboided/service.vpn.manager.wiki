@@ -7,3 +7,4 @@ In no particular order:
 * Add [Cactus VPN](https://www.cactusvpn.com/)
 * Add [Unotelly](http://help.unotelly.com/support/solutions/articles/184300-openvpn-info-and-files-please-read-)
 * Add [SmartDNSProxy](https://www.smartdnsproxy.com/)
+* Update list of PIA servers
