@@ -13,7 +13,7 @@ This is a Kodi addon that's designed to make it easy to set up and manage VPN co
 ## Risks in using a VPN
 If you think you need a VPN then it's likely you appreciate the benefits, but you should also understand that by introducing a VPN tunnel from your Kodi box to the outside world you bypass your firewall and the protection that gives you from external connections and attacks.  Some VPN providers appear to provide some rudimentary form of filtering and some do none at all.  If your provider does not provide filtering then SSH access (using a default user/password on builds like LibreELEC) to your Kodi box as well as access to the web interface could be possible.
 
-After you have installed the add-on and connected to the outside world, you will be told which IP address the Kodi box is using.  You should try and ping this address from another computer.  You should also enter the IP address into a web browser and see if the web interface is displayed.  If either of these things work, **you are not protected**.  You should consider if you can make changes to your firewall, use an up/down script or whether using a VPN Is right for you.
+After you have installed the add-on and connected to the outside world, you will be told which IP address the Kodi box is using.  You should try and ping this address from another computer.  You should also enter the IP address into a web browser and see if the web interface is displayed.  If either of these things work, **you are not protected**.  You should consider if you can make changes to your firewall, use an [up/down script|06.-Debug-Options#enable-updown-scripts] or whether using a VPN Is right for you.
 
 ## Supported platforms
 * LibreELEC (7.x onwards) 
