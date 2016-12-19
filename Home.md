@@ -48,6 +48,7 @@ After you have installed the add-on and connected to the outside world, you will
 * WiTopia
 * proXPN
 * VPN.ht
+* Windscribe
 
 The following providers have been added, but have not been verified as working yet.
 * IVPN
