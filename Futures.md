@@ -6,4 +6,3 @@ In no particular order:
 * Fix IVPN 
 * Add [Cactus VPN](https://www.cactusvpn.com/)
 * Add [Unotelly](http://help.unotelly.com/support/solutions/articles/184300-openvpn-info-and-files-please-read-)
-* Add [SmartDNSProxy](https://www.smartdnsproxy.com/)
