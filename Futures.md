@@ -1,6 +1,5 @@
 In no particular order:
 
-* Better/easier User Defined profiles
 * Allow user updating of preset VPNs (maybe...)
 * Kill switch.  Don't know how to do this universally yet.
 * Fix IVPN 
