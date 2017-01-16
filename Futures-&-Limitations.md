@@ -1,0 +1,16 @@
+** Futures
+
+In no particular order:
+
+* Allow user updating of preset VPNs (maybe...)
+* Kill switch.  Don't know how to do this universally yet.
+* Fix IVPN 
+* Add [Cactus VPN](https://www.cactusvpn.com/)
+* Add [Unotelly](http://help.unotelly.com/support/solutions/articles/184300-openvpn-info-and-files-please-read-)
+
+** Limitations
+
+Currently don't know how to fix these things:
+
+* VPN filtering only works for add-ons that display a window (e.g. a list of options or media).  Add-ons and scripts that have no window cannot be detected by the add-on and cannot switch to use an alternative location or connection.
+* Similarly, VPN filtering will not work for direct play media.  This means that media added to the library from an add-on that requires a VPN to work will not be detected and won't be switched.  For those that know or care, using a play monitor doesn't work as it's only triggered if play is successful (if it needs a VPN play won't start).
