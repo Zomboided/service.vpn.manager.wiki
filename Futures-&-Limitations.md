@@ -1,4 +1,4 @@
-** Futures
+## Futures
 
 In no particular order:
 
@@ -8,7 +8,7 @@ In no particular order:
 * Add [Cactus VPN](https://www.cactusvpn.com/)
 * Add [Unotelly](http://help.unotelly.com/support/solutions/articles/184300-openvpn-info-and-files-please-read-)
 
-** Limitations
+## Limitations
 
 Currently don't know how to fix these things:
 
