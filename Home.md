@@ -2,7 +2,7 @@ This is a Kodi addon that's designed to make it easy to set up and manage VPN co
 
 ## Features
 - Connect to VPN when Kodi starts; or _before_ Kodi starts (LibreELEC only)
-- Automatically switch between different VPN connections (or disconnect) based on add-on being used.
+- Choose the level of privacy required by automatically switching between different VPN connections (or disconnect) based on add-on being used.
 - Native support for ~30 VPN providers, plus a wizard to add additional unsupported providers / user managed VPN servers.
 - Monitor VPN connection and reconnect when necessary
 - Supports both UDP and TCP connections where available, using the default or user defined port
