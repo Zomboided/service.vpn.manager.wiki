@@ -10,7 +10,7 @@ In no particular order:
 
 ## Limitations
 
-Currently don't know how to fix these things:
+Currently don't know how to fix these things, and the work around for both is to manually cycle through the VPN connections using a button on your remote control/keyboard:
 
 * VPN filtering only works for add-ons that display a window (e.g. a list of options or media).  Add-ons and scripts that have no window cannot be detected by the add-on and cannot switch to use an alternative location or connection.
 * Similarly, VPN filtering will not work for direct play media.  This means that media added to the library from an add-on that requires a VPN to work will not be detected and won't be switched.  For those that know or care, using a play monitor doesn't work as it's only triggered if play is successful (if it needs a VPN play won't start).
