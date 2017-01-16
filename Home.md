@@ -6,7 +6,7 @@ This is a Kodi addon that's designed to make it easy to set up and manage VPN co
 - Native support for ~30 VPN providers, plus a wizard to add additional unsupported providers / user managed VPN servers.
 - Monitor VPN connection and reconnect when necessary
 - Supports both UDP and TCP connections where available, using the default or user defined port
-- Easy display and manual switching of profiles from a single button/remote key
+- Easy display and manual switching of VPN connections from a single button/remote key
 - Display screen overlay of current system information from a single button/remote key
 - (And randomly a local network speed test utility and system reboot timer)
 
