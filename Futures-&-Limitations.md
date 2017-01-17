@@ -3,6 +3,7 @@
 In no particular order:
 
 * Allow user updating of preset VPNs (maybe...)
+* User friendly (non command line) mapping of remote buttons to cycle
 * Kill switch.  Don't know how to do this universally yet.
 * Fix IVPN 
 * Add [Cactus VPN](https://www.cactusvpn.com/)
