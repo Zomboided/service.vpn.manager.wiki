@@ -50,6 +50,7 @@ After you have installed the add-on and connected to the outside world, you will
 * VPN.ht
 * Windscribe
 * VPN Unlimited
+* VPN.ac
 
 The following providers have been added, but have not been verified as working yet.
 * IVPN
@@ -57,5 +58,5 @@ The following providers have been added, but have not been verified as working y
 * RA4W
 * VPNSecure
 * Smart DNS Proxy
-* Hide.me (doesn't work well, see [here](https://forum.libreelec.tv/thread-1460-post-11058.html#pid11058))
+* Hide.me (might have been fixed now, otherwise see [here](https://forum.libreelec.tv/thread-1460-post-11058.html#pid11058))
 
