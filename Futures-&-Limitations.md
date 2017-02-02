@@ -3,7 +3,6 @@
 In no particular order:
 
 * Allow user updating of preset VPNs (maybe...)
-* Better integration of User Defined with the wizard
 * Kill switch.  Don't know how to do this universally yet.
 * Fix IVPN 
 * Add [Cactus VPN](https://www.cactusvpn.com/)
