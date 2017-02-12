@@ -48,7 +48,7 @@ After you have installed the add-on and connected to the outside world, you will
 * WiTopia
 * proXPN
 * VPN.ht
-* Windscribe
+* Windscribe (Pro accounts)
 * VPN Unlimited
 * VPN.ac
 
