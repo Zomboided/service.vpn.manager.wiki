@@ -51,12 +51,13 @@ After you have installed the add-on and connected to the outside world, you will
 * Windscribe (Pro accounts)
 * VPN Unlimited
 * VPN.ac
+* VPNSecure
 
 The following providers have been added, but have not been verified as working yet.
 * IVPN
 * SecureVPN.to
 * RA4W
-* VPNSecure
+* VPNarea
 * Smart DNS Proxy
 * Hide.me (might have been fixed now, otherwise see [here](https://forum.libreelec.tv/thread-1460-post-11058.html#pid11058))
 
