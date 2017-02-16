@@ -3,7 +3,6 @@
 In no particular order:
 
 * Allow user updating of preset VPNs (maybe...)
-* Fix system time when it's obviously wrong (problem on boards without clocks like the RPi)
 * Kill switch.  Don't know how to do this universally yet.
 * Fix IVPN 
 * Add [Cactus VPN](https://www.cactusvpn.com/)
