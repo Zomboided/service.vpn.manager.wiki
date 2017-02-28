@@ -22,7 +22,7 @@ After you have installed the add-on and connected to the outside world, you will
 * OpenELEC (5 onwards) 
 * Other Linux based installs (e.g. OSMC)
 * Windows (Windows 7 tested)
-* **Android is not currently supported**
+* **Android is not supported**
 
 ## Supported VPN providers
 * PIA / Private Internet Access
