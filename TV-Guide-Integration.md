@@ -12,6 +12,7 @@ You should avoid using [window ID filtering](https://github.com/Zomboided/servic
 ## Setting Up the TV Guide
 Go to the TV Guide settings VPN tab and check that both options are enabled.  These options will cause the VPN to switch before the channel is started; and that if there's no filter for a channel then the VPN in use when the TV Guide was started will be used instead.  To stop using VPN Manager with the TV Guide, turn these options off.
 
+![](http://i805.photobucket.com/albums/yy334/mattedsmith/VPN%20Mgr/screenshot002_zps1c6icfr8.png)
 
 ## Using the TV Guide
 It's as simple as selecting a channel to play (or using autoplay).  If the VPN connection needs to be changed then you'll see a set of notification boxes appear as normal.
