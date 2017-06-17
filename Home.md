@@ -61,5 +61,7 @@ The following providers have been added, but have not been verified as working y
 * RA4W
 * VPNarea
 * Smart DNS Proxy
+* VanishedVPN
+* PrivateVPN
 * Hide.me (might have been fixed now, otherwise see [here](https://forum.libreelec.tv/thread-1460-post-11058.html#pid11058))
 
