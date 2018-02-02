@@ -5,9 +5,6 @@ In no particular order:
 * Allow more flexible user updating of preset VPNs
 * Kill switch.  Don't know how to do this universally yet.
 * Fix IVPN 
-* Add [Cactus VPN](https://www.cactusvpn.com/)
-* Add [Unotelly](http://help.unotelly.com/support/solutions/articles/184300-openvpn-info-and-files-please-read-)
-* Add [Cryptostorm](https://cryptostorm.is/)
 
 ## Limitations
 
