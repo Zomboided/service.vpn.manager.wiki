@@ -33,7 +33,6 @@ After you have installed the add-on and connected to the outside world, you will
 * Invisible Browsing VPN
 * tigerVPN
 * Hide My Ass!
-* PureVPN
 * LiquidVPN
 * AirVPN
 * CyberGhost
