@@ -2,7 +2,6 @@
 
 In no particular order:
 
-* Allow more flexible user updating of preset VPNs
 * Kill switch.  Don't know how to do this universally yet.
 
 
