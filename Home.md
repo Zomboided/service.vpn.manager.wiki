@@ -10,7 +10,7 @@ This is a Kodi addon that's designed to make it easy to set up and manage VPN co
 - Easy display and manual switching of VPN connections from a single button/remote key
 - User API and third party add-on APIs
 - Display screen overlay of current system information from a single button/remote key
-- (And randomly a local network speed test utility and system reboot timer)
+- (And randomly a local unetwork speed test utility and system reboot timer)
 
 ## Risks in using a VPN
 If you think you need a VPN then it's likely you appreciate the benefits, but you should also understand that by introducing a VPN tunnel from your Kodi box to the outside world you bypass your firewall and the protection that gives you from external connections and attacks.  
@@ -52,6 +52,8 @@ After you have installed the add-on and connected to the outside world, you will
 * VPN Unlimited
 * VPN.ac
 * VPNSecure
+* NordVPN
+* Shellfire
 
 The following providers have been added, but have not been verified as working yet.
 * IVPN
